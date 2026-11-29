@@ -160,31 +160,6 @@
     ]
   },
   {
-    "dedupeKey": "job:d687ef7e-8db0-4b55-b0cb-d8b9ce845123",
-    "companyId": "company_4fddc46652962f97984f3c98cd4c0d5e",
-    "company": "Fort",
-    "companyDomain": "fort.cx",
-    "role": "Founding Engineer, Software",
-    "applyUrl": "https://go.landed.jobs/gm1w9im",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "backend fundamentals"
-    ],
-    "posted": "2026-11-04T00:18:37.591Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W26",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:4c06d24f-dc0b-4126-8539-28dbda92628e",
     "companyId": "company_eca5d73d958e4a5a5e5c6539cab9174b",
     "company": "Sparkles (YC W26)",
@@ -2441,7 +2416,7 @@
       "Hex",
       "Dagster"
     ],
-    "posted": "2026-11-18T18:23:02.580Z",
+    "posted": "2026-11-23T08:52:38.117Z",
     "companyTier": "A",
     "companyBadges": [
       "YC W24",
@@ -4874,6 +4849,36 @@
     ]
   },
   {
+    "dedupeKey": "job:5b79679a-77b1-4da7-bf54-78e22a899d24",
+    "companyId": "company_b8a9dd9a255fc0da706ff51072b02ebd",
+    "company": "Metriport",
+    "companyDomain": "metriport.com",
+    "role": "Senior AI/ML Engineer",
+    "applyUrl": "https://go.landed.jobs/jko701e",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "SQL",
+      "AWS",
+      "IaC",
+      "model serving"
+    ],
+    "posted": "2026-11-24T16:40:19.246Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S22",
+      "Seed"
+    ]
+  },
+  {
     "dedupeKey": "job:6f5580c3-c2a0-4e41-930e-68ea070731bd",
     "companyId": "company_47b7fb5224c9e008721f93c1e18fce77",
     "company": "Firecrawl",
@@ -5639,36 +5644,6 @@
     ]
   },
   {
-    "dedupeKey": "job:5b79679a-77b1-4da7-bf54-78e22a899d24",
-    "companyId": "company_b8a9dd9a255fc0da706ff51072b02ebd",
-    "company": "Metriport",
-    "companyDomain": "metriport.com",
-    "role": "Senior AI/ML Engineer",
-    "applyUrl": "https://go.landed.jobs/jko701e",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "SQL",
-      "AWS",
-      "IaC",
-      "model serving"
-    ],
-    "posted": "2026-10-07T00:03:41.355Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S22",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:21183582-29f7-44da-a5b7-0bd5161d4632",
     "companyId": "company_0b9e2cf327111f9b204bd22d661e0e65",
     "company": "Knowtex",
@@ -6047,28 +6022,6 @@
     ]
   },
   {
-    "dedupeKey": "job:1316766c-9f69-4244-b00a-552483bfca85",
-    "companyId": "company_39f5584208c174b16a349b5e0d753a06",
-    "company": "Agave",
-    "companyDomain": "useagave.com",
-    "role": "Full-Stack Software Engineer (New Grad)",
-    "applyUrl": "https://go.landed.jobs/wxrq6z7",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-10-27T17:34:29.492Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W22"
-    ]
-  },
-  {
     "dedupeKey": "job:57fc93c3-4d70-4b35-8534-481646a04278",
     "companyId": "company_47a0dd165f651aa66e4fc15f714825ea",
     "company": "Sieve",
@@ -6303,6 +6256,29 @@
     ]
   },
   {
+    "dedupeKey": "job:551f010b-34e9-48f2-8e08-c117806443f1",
+    "companyId": "company_f11cc57bbc6d4936027ca2138278825a",
+    "company": "Formance",
+    "companyDomain": "formance.com",
+    "role": "Pre-Sales Solutions Engineer",
+    "applyUrl": "https://go.landed.jobs/54vh6yw",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-27T17:46:32.174Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S21",
+      "Series A"
+    ]
+  },
+  {
     "dedupeKey": "job:feb58b92-f350-42b7-891f-ab965958ef98",
     "companyId": "company_20ef250522cea109ffa1e6ce7f05b156",
     "company": "Slash",
@@ -6496,36 +6472,11 @@
     ]
   },
   {
-    "dedupeKey": "job:402d36df-7956-482f-a90d-30b8f222ee22",
-    "companyId": "company_f11cc57bbc6d4936027ca2138278825a",
-    "company": "Formance",
-    "companyDomain": "formance.com",
-    "role": "Pre-Sales Solutions Engineer",
-    "applyUrl": "https://go.landed.jobs/kpqz8zy",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Kubernetes"
-    ],
-    "posted": "2026-11-07T00:00:54.175Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S21",
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:f806a1ac-93f7-45e5-89ae-52fabf1f3fe9",
     "companyId": "company_6d8a50470a805f6cc6e55d7f1d7f607a",
     "company": "ARQ",
     "companyDomain": "arqfinance.com",
-    "role": "Security Engineer | Generalist",
+    "role": "Security Engineer",
     "applyUrl": "https://go.landed.jobs/xqgpsa9",
     "location": "London, UK +3",
     "locations": [
@@ -6995,6 +6946,31 @@
     "companyBadges": [
       "YC S21",
       "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:4bcaa392-150b-4c3d-8079-867ee0fe4fe3",
+    "companyId": "company_fdefeca6cb1e72025b0f1797e65b6009",
+    "company": "SigNoz",
+    "companyDomain": "signoz.io",
+    "role": "Product Manager, Open Source Growth",
+    "applyUrl": "https://go.landed.jobs/sd92pqc",
+    "location": "🌐 Remote (India, US)",
+    "locations": [
+      "India"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "",
+    "skills": [
+      "observability"
+    ],
+    "posted": "2026-11-28T01:57:59.448Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "YC W21",
+      "Seed"
     ]
   },
   {
@@ -8170,6 +8146,36 @@
     ]
   },
   {
+    "dedupeKey": "job:1cf7b0b3-02ea-4c8f-acd3-432fa2c5ddfa",
+    "companyId": "company_4442dbc2d19f6b0962908c15fa048c84",
+    "company": "Candid Health",
+    "companyDomain": "candidhealth.com",
+    "role": "GTM Analytics Engineering Lead",
+    "applyUrl": "https://go.landed.jobs/5albfu2",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "Denver, CO",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "SQL",
+      "Tableau",
+      "Looker",
+      "Salesforce",
+      "HubSpot"
+    ],
+    "posted": "2026-11-28T16:24:23.814Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W20"
+    ]
+  },
+  {
     "dedupeKey": "job:7d4a8abc-15eb-4ccf-ba12-1b8c84ea64ba",
     "companyId": "company_0c2862758daab9d9a72e96b643283046",
     "company": "Ditto",
@@ -8190,32 +8196,6 @@
     "companyBadges": [
       "YC W20",
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:fdde9151-5108-475f-9d5d-a0a3c9a1e4ef",
-    "companyId": "company_676632ee0e9c2ab535e0b4c4f8d028c9",
-    "company": "PostHog",
-    "companyDomain": "posthog.com",
-    "role": "Data Scientist (Sales)",
-    "applyUrl": "https://go.landed.jobs/xwacona",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "",
-    "skills": [
-      "causal inference",
-      "Salesforce"
-    ],
-    "posted": "2026-11-24T14:38:30.624Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W20",
-      "$1.4B valuation"
     ]
   },
   {
@@ -8576,6 +8556,37 @@
     "companyBadges": [
       "YC W20",
       "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:024a32f0-6abb-4a0d-905f-9540646cc157",
+    "companyId": "company_4442dbc2d19f6b0962908c15fa048c84",
+    "company": "Candid Health",
+    "companyDomain": "candidhealth.com",
+    "role": "AI/ML Engineer",
+    "applyUrl": "https://go.landed.jobs/xnvhykc",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "NLP",
+      "LLM",
+      "Python",
+      "PostgreSQL",
+      "BigQuery",
+      "Google Cloud",
+      "Terraform"
+    ],
+    "posted": "2026-10-06T16:42:18.789Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W20"
     ]
   }
 ]
