@@ -6,9 +6,10 @@
     "companyDomain": "dispatch.space",
     "role": "VP of Engineering",
     "applyUrl": "https://www.landed.jobs/jobs/807e0f1b-969b-4f41-8768-eed805358d3f?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A807e0f1b-969b-4f41-8768-eed805358d3f",
-    "location": "New York City, NY",
+    "location": "New York City, NY · San Francisco, CA",
     "locations": [
-      "New York City, NY"
+      "New York City, NY",
+      "San Francisco, CA"
     ],
     "remote": "",
     "region": "us",
@@ -124,32 +125,6 @@
     ]
   },
   {
-    "dedupeKey": "job:92c657c0-aeb4-42e6-991e-74a51bd64f1f",
-    "companyId": "company_aa7742c86b240a6a0dac637c7d654e87",
-    "company": "Asendia AI",
-    "companyDomain": "asendia.ai",
-    "role": "Product Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/92c657c0-aeb4-42e6-991e-74a51bd64f1f?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A92c657c0-aeb4-42e6-991e-74a51bd64f1f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Canada",
-      "Germany"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-10-31T14:25:41.263Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC P26",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:29897207-64cc-49a5-9007-f36e13e235fb",
     "companyId": "company_9a473fdd789323e906c84b5a7c721976",
     "company": "Runtime",
@@ -169,6 +144,40 @@
     "companyTier": "C",
     "companyBadges": [
       "YC P26"
+    ]
+  },
+  {
+    "dedupeKey": "job:125975c0-1690-4e5b-97fb-01d077efb7a3",
+    "companyId": "company_1d3ea1146e68d594ca276c3b291660df",
+    "company": "LightSprint",
+    "companyDomain": "lightsprint.ai",
+    "role": "Senior Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/125975c0-1690-4e5b-97fb-01d077efb7a3?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A125975c0-1690-4e5b-97fb-01d077efb7a3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "ephemeral sandboxes or remote execution",
+      "E2B",
+      "Blaxel",
+      "coding agents",
+      "browser-based development environments",
+      "per-branch previews",
+      "cold-start times",
+      "resource utilization",
+      "cost for short-lived compute workloads",
+      "infrastructure for teams with security or compliance requirements"
+    ],
+    "posted": "2026-09-29T14:10:27.777Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC P26",
+      "Seed"
     ]
   },
   {
@@ -776,39 +785,6 @@
     ]
   },
   {
-    "dedupeKey": "job:119c0e00-fdd8-4be8-a624-d93d57271e33",
-    "companyId": "company_07fa982eb444c36031eac40e4b6b7fb5",
-    "company": "GhostEye",
-    "companyDomain": "ghosteye.ai",
-    "role": "Software Engineer - Backend / Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/119c0e00-fdd8-4be8-a624-d93d57271e33?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A119c0e00-fdd8-4be8-a624-d93d57271e33",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TypeScript",
-      "Rust",
-      "AWS",
-      "model serving",
-      "Amazon Web Services (AWS)",
-      "Microsoft Azure",
-      "Software Architecture",
-      "Information Security",
-      "Software Security"
-    ],
-    "posted": "2026-10-26T14:13:36.499Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S25",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:92275399-0cfe-4b87-a198-3372a87d104e",
     "companyId": "company_ea887e38a431e7aa281ea4625c9772ba",
     "company": "Manufact",
@@ -1028,6 +1004,41 @@
       "CI/CD"
     ],
     "posted": "2026-09-30T00:39:43.732Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "YC S25",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:64fe337e-030d-477d-b982-a3f875adc038",
+    "companyId": "company_8d562da5be5b1288ebd8e3f2c92ee3b6",
+    "company": "Dedalus Labs",
+    "companyDomain": "dedaluslabs.ai",
+    "role": "Platform Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/64fe337e-030d-477d-b982-a3f875adc038?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A64fe337e-030d-477d-b982-a3f875adc038",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Go",
+      "Rust",
+      "C++",
+      "Linux debugging",
+      "API design",
+      "TypeScript",
+      "Build systems",
+      "CI/CD",
+      "Kubernetes",
+      "Terraform",
+      "observability"
+    ],
+    "posted": "2026-09-29T21:48:22.273Z",
     "companyTier": "C",
     "companyBadges": [
       "YC S25",
@@ -1718,6 +1729,32 @@
     ]
   },
   {
+    "dedupeKey": "job:03fa5945-6b9f-4bbd-9287-cc6bba842c1c",
+    "companyId": "company_a546eb981b1e1637c1a0be52822edbdb",
+    "company": "Unusual",
+    "companyDomain": "unusual.ai",
+    "role": "AI Engineer - Unusual Ventures",
+    "applyUrl": "https://www.landed.jobs/jobs/03fa5945-6b9f-4bbd-9287-cc6bba842c1c?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A03fa5945-6b9f-4bbd-9287-cc6bba842c1c",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "go",
+      "LLM"
+    ],
+    "posted": "2026-09-29T21:45:43.812Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC F24",
+      "Seed"
+    ]
+  },
+  {
     "dedupeKey": "job:41374963-d06f-4c5d-b633-00ea23363977",
     "companyId": "company_786629925321270e75144842269970fb",
     "company": "Conveo",
@@ -2382,36 +2419,6 @@
     "companyBadges": [
       "YC S24",
       "$500M valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:da2186f6-6cf2-429c-b033-acc60daf84c5",
-    "companyId": "company_43c90a997315894791a6705b48a10f89",
-    "company": "Poka Labs",
-    "companyDomain": "pokalabs.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/da2186f6-6cf2-429c-b033-acc60daf84c5?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3Ada2186f6-6cf2-429c-b033-acc60daf84c5",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "Québec, Canada",
-      "Montréal, Canada",
-      "Arizona, AZ"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "LLMs and AI agents in production",
-      "GTM tools such as HubSpot, Clay, Gong or 6sense",
-      "automation platforms such as Zapier, Make, n8n or Workato"
-    ],
-    "posted": "2026-11-03T16:12:28.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S24",
-      "Seed"
     ]
   },
   {
@@ -4028,42 +4035,6 @@
     ]
   },
   {
-    "dedupeKey": "job:36453b91-881f-4e01-a1ad-ca71ed2eee4f",
-    "companyId": "company_fa18f24c249c245b191c958a95b5d472",
-    "company": "Outset",
-    "companyDomain": "outset.ai",
-    "role": "Research Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/36453b91-881f-4e01-a1ad-ca71ed2eee4f?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A36453b91-881f-4e01-a1ad-ca71ed2eee4f",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "computational social science",
-      "data science",
-      "survey-methodology",
-      "human-computation interaction",
-      "experiment design",
-      "statistical techniques",
-      "machine learning",
-      "LLM-based approaches",
-      "transformer-based language models",
-      "fine-tuning",
-      "embedding-based methods",
-      "panel-based data collection"
-    ],
-    "posted": "2026-10-22T17:47:16.689Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S23",
-      "Series B"
-    ]
-  },
-  {
     "dedupeKey": "job:8e9d9ad9-432d-464b-b88a-04c2b8ddbcba",
     "companyId": "company_fa18f24c249c245b191c958a95b5d472",
     "company": "Outset",
@@ -4158,6 +4129,32 @@
     ]
   },
   {
+    "dedupeKey": "job:00135f47-e251-414a-bf03-0dcc1c5cc017",
+    "companyId": "company_fa18f24c249c245b191c958a95b5d472",
+    "company": "Outset",
+    "companyDomain": "outset.ai",
+    "role": "Researcher",
+    "applyUrl": "https://www.landed.jobs/jobs/00135f47-e251-414a-bf03-0dcc1c5cc017?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A00135f47-e251-414a-bf03-0dcc1c5cc017",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "qualitative research",
+      "participant recruitment"
+    ],
+    "posted": "2026-10-08T22:42:17.642Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S23",
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:b354ce57-1dac-492a-b824-5f9cdb2a309a",
     "companyId": "company_fa5f4f119cb60b748d096e4cafe91503",
     "company": "Campfire",
@@ -4187,6 +4184,94 @@
     "companyBadges": [
       "YC S23",
       "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:892c6ed3-dbc2-4bdf-996b-9a3cabd6bd35",
+    "companyId": "company_5e95dab473784cab1074d67bf5eb2731",
+    "company": "Santé",
+    "companyDomain": "santehq.com",
+    "role": "Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/892c6ed3-dbc2-4bdf-996b-9a3cabd6bd35?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A892c6ed3-dbc2-4bdf-996b-9a3cabd6bd35",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "",
+    "skills": [
+      "Figma",
+      "Claude/Codex",
+      "Codex",
+      "Claude Code",
+      "Conductor"
+    ],
+    "posted": "2026-09-29T19:31:37.302Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S23",
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:4102e2b9-44cd-4217-838a-a5e6da76b388",
+    "companyId": "company_2a7dba507b543faa844321ae6998a408",
+    "company": "Twenty",
+    "companyDomain": "twenty.com",
+    "role": "Staff Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/4102e2b9-44cd-4217-838a-a5e6da76b388?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A4102e2b9-44cd-4217-838a-a5e6da76b388",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "PySpark",
+      "AWS",
+      "Python",
+      "SQL",
+      "BigQuery",
+      "Kafka",
+      "observability"
+    ],
+    "posted": "2026-09-29T14:53:42.796Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S23",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:0edbc38f-3e1f-4412-9ec7-1a5408b66f32",
+    "companyId": "company_2a7dba507b543faa844321ae6998a408",
+    "company": "Twenty",
+    "companyDomain": "twenty.com",
+    "role": "Staff/Principal Frontend Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0edbc38f-3e1f-4412-9ec7-1a5408b66f32?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A0edbc38f-3e1f-4412-9ec7-1a5408b66f32",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "go",
+      "TypeScript",
+      "React",
+      "js"
+    ],
+    "posted": "2026-09-29T14:14:14.025Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S23",
+      "Seed"
     ]
   },
   {
@@ -7124,35 +7209,28 @@
     ]
   },
   {
-    "dedupeKey": "job:f1b8ec39-727c-4b20-ae8d-cc85ab897b98",
+    "dedupeKey": "job:8076f864-2035-4e3f-8128-7737a10e768e",
     "companyId": "company_917cc781464b1b0b2f99dc71318f8b2e",
     "company": "Confido",
     "companyDomain": "confidotech.com",
-    "role": "Senior Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f1b8ec39-727c-4b20-ae8d-cc85ab897b98?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3Af1b8ec39-727c-4b20-ae8d-cc85ab897b98",
+    "role": "Analytics Engineer, Finance",
+    "applyUrl": "https://www.landed.jobs/jobs/8076f864-2035-4e3f-8128-7737a10e768e?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A8076f864-2035-4e3f-8128-7737a10e768e",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
     ],
     "remote": "",
     "region": "us",
-    "family": "security",
-    "level": "senior",
+    "family": "data_science_analytics",
+    "level": "mid",
     "skills": [
-      "AWS",
-      "Terraform",
-      "Kubernetes",
-      "Python",
-      "TypeScript",
-      "Ruby",
-      "SOC 2",
-      "React",
-      "PostgreSQL",
-      "Docker",
-      "GitHub Actions",
-      "Grafana"
+      "SQL",
+      "dbt",
+      "BI tools",
+      "SaaS finance",
+      "CRM data"
     ],
-    "posted": "2026-11-09T21:24:51.315Z",
+    "posted": "2026-11-04T21:42:24.689Z",
     "companyTier": "B",
     "companyBadges": [
       "YC S21",
@@ -8320,84 +8398,6 @@
     "companyTier": "C",
     "companyBadges": [
       "YC S20",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:2c0f656d-673a-44b3-a575-69afcd107df5",
-    "companyId": "company_a4fb6f3afa6dbc1b22c7bed701d660af",
-    "company": "Roboflow",
-    "companyDomain": "roboflow.com",
-    "role": "Infrastructure Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2c0f656d-673a-44b3-a575-69afcd107df5?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A2c0f656d-673a-44b3-a575-69afcd107df5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Singapore"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Kubernetes",
-      "Node.js",
-      "Python",
-      "Docker",
-      "PyTorch",
-      "Tensorflow",
-      "GitHub Actions",
-      "Spacelift"
-    ],
-    "posted": "2026-10-12T16:56:46.623Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S20",
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:e1c54aef-87a6-4b52-b1c4-2cb6ff32b4c6",
-    "companyId": "company_0c2862758daab9d9a72e96b643283046",
-    "company": "Ditto",
-    "companyDomain": "dittowords.com",
-    "role": "Software Engineer, Networking",
-    "applyUrl": "https://www.landed.jobs/jobs/e1c54aef-87a6-4b52-b1c4-2cb6ff32b4c6?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3Ae1c54aef-87a6-4b52-b1c4-2cb6ff32b4c6",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote (Atlanta, Washington DC, San Francisco,"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-18T19:42:08.969Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W20",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:511d3bb6-cb99-411c-b9a4-b08ab56133f8",
-    "companyId": "company_0c2862758daab9d9a72e96b643283046",
-    "company": "Ditto",
-    "companyDomain": "dittowords.com",
-    "role": "Principal Software Engineer, Edge AI and SDK",
-    "applyUrl": "https://www.landed.jobs/jobs/511d3bb6-cb99-411c-b9a4-b08ab56133f8?utm_source=github&utm_medium=referral&utm_campaign=github-yc-startup-jobs&utm_content=job%3A511d3bb6-cb99-411c-b9a4-b08ab56133f8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote (Atlanta, Washington DC, San Francisco,"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-12-15T19:07:16.229Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W20",
       "Series A"
     ]
   }
